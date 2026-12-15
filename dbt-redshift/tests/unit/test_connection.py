@@ -333,7 +333,6 @@ class TestConnection(TestCase):
         assert default_credentials.tcp_keepalive_idle is None
         assert default_credentials.tcp_keepalive_interval is None
         assert default_credentials.tcp_keepalive_count is None
-<<<<<<< HEAD
 
 
 class TestQueryGroup(TestCase):
@@ -717,5 +716,3 @@ class TestExecuteRetryTransientErrors(TestCase):
             "could not complete because of conflict with concurrent transaction",
             always_fail=True,
         )
-=======
->>>>>>> d65209754 (110.5.0 bump (#8))
